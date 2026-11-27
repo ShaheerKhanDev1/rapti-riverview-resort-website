@@ -1,0 +1,20 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Server / hosting junk
+error_log
+*.log
+cgi-bin/
+.well-known/
+*.zip
+*.rar
+
+# Dependencies / OS / editors
+node_modules/
+vendor/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
